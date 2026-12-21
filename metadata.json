@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Flap",
+  "description": "Retro pixel art Flappy Bird arcade game with smooth physics, dynamic day-to-night skies, selectable bird skins, and chiptune sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
